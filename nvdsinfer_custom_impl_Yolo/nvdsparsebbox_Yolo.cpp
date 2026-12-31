@@ -34,7 +34,7 @@ NvDsInferParseYolo(std::vector<NvDsInferLayerInfo> const& outputLayersInfo, NvDs
 static NvDsInferParseObjectInfo
 convertBBox(const float& bx1, const float& by1, const float& bx2, const float& by2, const uint& netW, const uint& netH)
 {
-  NvDsInferParseObjectInfo b;
+  NvDsInferParseObjectInfo b{};
 
   float x1 = bx1;
   float y1 = by1;
